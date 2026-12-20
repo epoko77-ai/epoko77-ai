@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="58" viewBox="0 0 1000 58" role="img" aria-label="GitHub repository stats for epoko77-ai">
+  <rect x="0.5" y="0.5" width="999" height="57" rx="10" fill="#101216" stroke="#262B35" />
+  <circle cx="24" cy="29" r="3.5" fill="#EA6B4D" />
+
+  <text x="40" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#6D7482">TOTAL STARS</text>
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#F2EFE9">7,650</text>
+
+  <line x1="185" y1="14" x2="185" y2="44" stroke="#262B35" />
+  <text x="207" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#6D7482">FORKS</text>
+  <text x="207" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#F2EFE9">890</text>
+
+  <line x1="330" y1="14" x2="330" y2="44" stroke="#262B35" />
+  <text x="352" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#6D7482">OPEN-SOURCE TOOLS</text>
+  <text x="352" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#F2EFE9">17</text>
+
+  <line x1="530" y1="14" x2="530" y2="44" stroke="#262B35" />
+  <text x="552" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#6D7482">RECENTLY ACTIVE</text>
+  <text x="552" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#A3A8B4">design-diversity · pdf-patch · im-not-ai</text>
+</svg>
