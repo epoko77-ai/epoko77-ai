@@ -3,7 +3,7 @@
   <circle cx="24" cy="29" r="3.5" fill="#C44329" />
 
   <text x="40" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#827D74">TOTAL STARS</text>
-  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#151513">7,708</text>
+  <text x="40" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#151513">7,719</text>
 
   <line x1="185" y1="14" x2="185" y2="44" stroke="#E1DBD0" />
   <text x="207" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#827D74">FORKS</text>
@@ -11,9 +11,9 @@
 
   <line x1="330" y1="14" x2="330" y2="44" stroke="#E1DBD0" />
   <text x="352" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#827D74">OPEN-SOURCE TOOLS</text>
-  <text x="352" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#151513">17</text>
+  <text x="352" y="42" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="16" font-weight="700" fill="#151513">18</text>
 
   <line x1="530" y1="14" x2="530" y2="44" stroke="#E1DBD0" />
   <text x="552" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="1.2" fill="#827D74">RECENTLY ACTIVE</text>
-  <text x="552" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#504D46">design-diversity · pdf-patch · im-not-ai</text>
+  <text x="552" y="41" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12.5" font-weight="500" fill="#504D46">korean-bill-debate-mcp · write-like-me-ko</text>
 </svg>
